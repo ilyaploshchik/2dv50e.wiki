@@ -1,13 +1,13 @@
 Welcome to the 2dv50e wiki!
 
-*** Data
+### Data
 4 datasets are provided:
 1. Heart Disease
 1. Breast Cancer Wisconsin (Diagnostic)
 1. Pima Indian Diabetes
 1. Vehicle Silhouettes
 
-Each dataset includes following files:
+### Each dataset includes following files:
  - dataset.csv - original csv file with all respective features
  - target.csv - csv file with target class instances
  - topModels.csv - top 55 models (5 models per base learning algorithm)
