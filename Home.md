@@ -7,7 +7,8 @@ Welcome to the 2dv50e wiki!
 1. Pima Indian Diabetes
 1. Vehicle Silhouettes
 
-### Each dataset includes following files:
+### Dataset structure
+Each dataset includes following files:
  - dataset.csv - original csv file with all respective features
  - target.csv - csv file with target class instances
  - topModels.csv - top 55 models (5 models per base learning algorithm)
